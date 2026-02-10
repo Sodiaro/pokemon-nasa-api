@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>API Demo Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>API Integration Assignment</h1>
+
+  <!-- PokéAPI Section -->
+  <section>
+    <h2>Pokémon Finder (No API Key)</h2>
+    <input type="text" id="pokemonInput" placeholder="Enter Pokémon name" />
+    <button onclick="getPokemon()">Search</button>
+
+    <div id="pokemonResult"></div>
+  </section>
+
+  <!-- NASA APOD Section -->
+  <section>
+    <h2>NASA Astronomy Picture of the Day (With API Key)</h2>
+    <button onclick="getApod()">Load APOD</button>
+
+    <div id="apodResult"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
